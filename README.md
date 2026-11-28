@@ -7,11 +7,13 @@ distributed copy carries a build marker.
 
 # Carpe Diem — the public sample, as a website
 
-**Build 1092, 28 November 2026.** The About panel ends with "1092 · 528171092 · Public sample". It HIDES the Backup button, as the public sample should. The committee demo keeps it.
+**Build 1093, 28 November 2026.** The About panel ends with "1093 · 528171093 · Public sample". It HIDES the Backup button, as the public sample should. The committee demo keeps it.
 
 **A protected copy.** This page carries no tool that hands out Carpe Diem's code: no mini Forge and no Edit this app; its comments are gone and its scripts are compact; a mark at the foot of the screen gives its terms. Every right is reserved to the author.
 
-**New in build 1092.** The Schedae panel's Tabula and Imago keys are their own size again, as in Magister's dock: two small stones side by side at the head of the panel, no longer stretched across it.
+**New in build 1093.** Four new sticky note papers, the wisteria shades the family's notes now share: Hydrangea, Orchid, Lilac grey and Wisteria, each with its own deep night. Primrose keeps its pastel yellow by day and turns a champagne taupe by night in place of the olive bronze. The six papers you know are otherwise as they were.
+
+**Earlier, in build 1092.** The Schedae panel's Tabula and Imago keys are their own size again, as in Magister's dock: two small stones side by side at the head of the panel, no longer stretched across it.
 
 **Earlier, in build 1091.** The Library's Thread shows its needle points again: the knots on the golden thread beside the books' spines grow in and shine, with their twinkles, as they were made to (build 1070's way of resting what cannot be seen had held them at nothing before they could appear).
 
