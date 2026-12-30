@@ -7,11 +7,13 @@ distributed copy carries a build marker.
 
 # Carpe Diem — the public sample, as a website
 
-**Build 1091, 14 November 2026.** The About panel ends with "1091 · 528171091 · Public sample". It HIDES the Backup button, as the public sample should. The committee demo keeps it.
+**Build 1121, 29 December 2026.** The About panel ends with "1121 · 528171121 · Public sample". It HIDES the Backup button, as the public sample should. The committee demo keeps it.
 
 **A protected copy.** This page carries no tool that hands out Carpe Diem's code: no mini Forge and no Edit this app; its comments are gone and its scripts are compact; a mark at the foot of the screen gives its terms. Every right is reserved to the author.
 
-**New in build 1091.** The Library's Thread shows its needle points again: the knots on the golden thread beside the books' spines grow in and shine, with their twinkles, as they were made to (build 1070's way of resting what cannot be seen had held them at nothing before they could appear).
+**New in builds 1092 to 1121.** The public sample now carries everything made since build 1091. Carpe Diem opens on a new introduction door that fills the window: a brass hourglass on two navy books by Day, deep navy by Night, and at its heart the logo's fleur-de-lis in 3D, its five leather-bound books lifting when pointed at. The app fits the screen it is on, wider and centred on a large display, and the side bar folds away. The Quiet Screen has a real photographed sky, with moonlit clouds by Night, real filmed waterfalls in the elven valley and Velaris, and four quiet scenes: the Moonlit lake, the Moon in mist, Dusk and the Lantern. The book cards have a Night look of their own, by lamplight. Les Misérables by Victor Hugo joins Term Four, so the curriculum reads forty-one modules, and the seminar room's slides read in French. The About panel reads in full again, in English and in French.
+
+**Earlier, in build 1091.** The Library's Thread shows its needle points again: the knots on the golden thread beside the books' spines grow in and shine, with their twinkles, as they were made to (build 1070's way of resting what cannot be seen had held them at nothing before they could appear).
 
 **Earlier, in build 1090.** This demonstration now carries builds 1082 to 1089: Tabula prints in colour and keeps paragraphs and bullet points in good order, the five rooms speak French throughout, the Writing Rooms each have a face of their own, and the Guidebook stands in nine sections with a search and a short guided tour; the Projects chapter is in Your projects.
 
